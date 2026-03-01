@@ -1,0 +1,28 @@
+
+Drift detected in work_policy
+Old version: 1
+New version: 2
+Reason: CONFLICT: YES
+REASON: The old statement mandates 5 days in the office, while the new statement allows for 2 days of remote work, thereby reducing the mandatory in-office days.
+--------------------------------------------------
+
+Drift detected in work_policy
+Old version: 1
+New version: 2
+Reason: CONFLICT: YES
+REASON: The old statement mandates 5 days in the office, while the new statement permits remote work for 2 of those days.
+--------------------------------------------------
+
+Drift detected in work_policy
+Old version: 1
+New version: 2
+Reason: CONFLICT: YES
+REASON: The old statement mandates 5 days in office (0 remote), while the new statement allows 2 days remote (implying 3 days in office), which are mutually exclusive.
+--------------------------------------------------
+
+Drift detected in work_policy
+Old version: 1
+New version: 2
+Reason: CONFLICT: YES
+REASON: The old statement mandates 5 days in-office, while the new statement permits 2 remote days, which directly violates the 5-day in-office requirement.
+--------------------------------------------------
